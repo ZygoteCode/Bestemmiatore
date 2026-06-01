@@ -1,0 +1,76 @@
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.exe.config
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.exe
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.pdb
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.xml
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbprojResolveAssemblyReference.cache
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Form1.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Resources.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.SendMessageBox.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbproj.GenerateResource.Cache
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbproj.CoreCompileInputs.cache
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.exe
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.xml
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.pdb
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.OpenSite.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.HTMLScript.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.PHPScript.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.BatchScript.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.VBSScript.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Webcam.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.MultipleKeys.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Keylogger.resources
+C:\Users\Utente\Desktop\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Monitor.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.exe.config
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.exe
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.pdb
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.xml
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbprojResolveAssemblyReference.cache
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.BatchScript.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Form1.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.HTMLScript.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Keylogger.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Monitor.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.MultipleKeys.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Resources.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.OpenSite.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.PHPScript.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.SendMessageBox.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.VBSScript.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Webcam.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbproj.GenerateResource.Cache
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.exe
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.xml
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.pdb
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.FileZilla_Steale.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Sound_Beep.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.ProcessesManager.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbproj.CoreCompileInputs.cache
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.CustomProcess.resources
+C:\Users\Utente\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.FileManager.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.exe.config
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.exe
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.pdb
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\bin\Debug\Bestemmiatore RAT.xml
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbprojAssemblyReference.cache
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.BatchScript.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.CustomProcess.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.FileManager.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.FileZilla_Steale.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Form1.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.HTMLScript.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Keylogger.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Monitor.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.MultipleKeys.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Resources.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.OpenSite.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.PHPScript.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.ProcessesManager.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.SendMessageBox.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Sound_Beep.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.VBSScript.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore_RAT.Webcam.resources
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbproj.GenerateResource.cache
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.vbproj.CoreCompileInputs.cache
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.exe
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.xml
+C:\Users\zLex_\Desktop\Progetti\Bestemmiatore\Progetto\Bestemmiatore RAT\Bestemmiatore RAT\obj\Debug\Bestemmiatore RAT.pdb
